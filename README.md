@@ -155,10 +155,12 @@ plt.tight_layout()
 plt.show()
 ~~~
 ## OUTPUT:
-![alt text](image.png)
-![alt text](image-1.png)
-![alt text](image-2.png)
-![alt text](image-3.png)
+<img width="936" height="546" alt="image" src="https://github.com/user-attachments/assets/d3e6e9c8-33f0-4314-b09f-b4406d7849fa" />
+
+<img width="942" height="552" alt="image" src="https://github.com/user-attachments/assets/0a1bcf1f-efd1-4efe-9c61-ecdfab86f8b2" />
+
+<img width="938" height="548" alt="image" src="https://github.com/user-attachments/assets/fa0305d0-3398-44e7-9486-0c9ff5e0b61d" />
+
 ## 5. Functions Used
 
 | Function | Description |
