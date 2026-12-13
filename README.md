@@ -182,6 +182,4 @@ The Russian license plate detection and blurring experiment was successfully per
 
 This experiment demonstrates how Haar Cascade Classifiers can be used for object detection and how image processing techniques can protect sensitive information by blurring vehicle license plates.
 
-**Submitted By:**  
-KARNAM PAREESH NAIDU  
-**Register Number:** 212225230129
+
