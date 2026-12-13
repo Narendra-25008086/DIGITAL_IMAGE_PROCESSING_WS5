@@ -161,6 +161,8 @@ plt.show()
 
 <img width="938" height="548" alt="image" src="https://github.com/user-attachments/assets/fa0305d0-3398-44e7-9486-0c9ff5e0b61d" />
 
+<img width="1152" height="342" alt="image" src="https://github.com/user-attachments/assets/19bc83a0-9b3f-40ca-84a1-353d2b53979b" />
+
 ## 5. Functions Used
 
 | Function | Description |
