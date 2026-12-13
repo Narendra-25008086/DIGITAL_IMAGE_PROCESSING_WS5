@@ -1,10 +1,12 @@
 # DIGITAL_IMAGE_PROCESSING_TECHNIQUES_WS5
 
 # EXPERIMENT: RUSSIAN LICENSE PLATE DETECTION AND BLURRING USING OPENCV
+**Name:** NARENDRA KRISHNAN KS  
+**Register Number:** 212225240096
 
-**Name:** KARNAM PAREESH NAIDU  
-**Register Number:** 212225230129  
-**Date:** 06-12-2026
+
+**Date:** 13-12-2026
+
 
 ## 1. Aim
 To detect Russian vehicle license plates using Haar Cascade Classifier and blur the detected license plate regions using OpenCV.
